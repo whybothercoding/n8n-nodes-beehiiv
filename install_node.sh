@@ -40,7 +40,6 @@
 #
 # Generalized (PACKAGE_DIR_NAME env var) so this script can be reused
 # verbatim by any other self-developed node shipping to the same VPS.
-# Canonical copy: ~/Documents/systems/n8n-node-package-skeleton/reference/install_to_custom.sh
 set -e
 
 N8N_USER="${N8N_USER:-$(whoami)}"
