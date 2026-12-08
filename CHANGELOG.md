@@ -4,6 +4,29 @@ All notable changes to this project are documented here. Format loosely follows 
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-08
+
+n8n 3.x compatibility. No runtime behaviour changes.
+
+- Dev tooling upgraded to `@n8n/node-cli` 1.x: 0.x invoked `npx n8n`, which n8n 3.0 removed. Verified to load and register on n8n 3.4.1.
+- README: install note for `N8N_UNVERIFIED_PACKAGES_ENABLED`, and `npm run dev` now needs Docker or Podman.
+- `repository.url` normalised to the `git+https://` form.
+
+## [0.1.5] - 2026-09-10
+
+- Fixed the node icon rendering as an opaque white square instead of the beehive logo.
+
+## [0.1.4] - 2026-09-10
+
+- Fixed `beehiiv.dark.svg`'s background (was white behind a white icon).
+- Dependency refresh: bumped `@n8n/node-cli`, jest, prettier and typescript (patch) plus transitive deps; approved dependency install scripts.
+- CI: `engines.node` floor (`>=20.0.0`), widened Node matrix, npm pinned per Node major (`--ignore-scripts` on the 20.x leg).
+- Docs: npm version and provenance badges; `install_node.sh` now targets `~/.n8n/custom/`.
+
+## [0.1.3] - 2026-09-03
+
+- Fixed list pagination: Beehiiv returns `has_more`/`next_cursor` as flat siblings of `data`, not nested under `pagination`, so "Return All" previously stopped after the first page.
+
 ## [0.1.2]
 
 Fixed `author.email` in package.json — was `theo@slasha.com` (stale), now the correct `contact@indiegoweb.com`. No functional changes to the node.
