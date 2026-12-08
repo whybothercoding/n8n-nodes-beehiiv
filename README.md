@@ -26,6 +26,8 @@ This is an n8n community node. It lets you use [Beehiiv](https://www.beehiiv.com
 
 Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n community nodes documentation. The npm package name is `@indiegoweb/n8n-nodes-beehiiv` (scoped — the unscoped `n8n-nodes-beehiiv` belongs to an unrelated package).
 
+On self-hosted n8n 3.x, unverified community packages are disabled by default (`N8N_UNVERIFIED_PACKAGES_ENABLED=false`). To install this package from npm, set `N8N_UNVERIFIED_PACKAGES_ENABLED=true` in the n8n environment and restart n8n.
+
 ## Operations
 
 Every list-style operation supports **Return All** and **Limit**, and walks Beehiiv's cursor pagination automatically — you get one n8n item per record, not one item holding the whole page.
@@ -113,8 +115,10 @@ npm install
 npm run build      # compile + copy assets to dist/
 npm test           # jest unit tests (pagination, preSend helpers, node structure)
 npm run lint        # n8n community-node lint rules
-npm run dev         # run n8n locally with this node loaded
+npm run dev         # run n8n locally (Docker/Podman) with this node loaded
 ```
+
+`npm run dev` (`n8n-node dev`, `@n8n/node-cli` 1.x) runs n8n in the official Docker/Podman image, so Docker or Podman must be installed and running. n8n data persists in a per-image volume (`n8n-node-cli-data-<image>`), not `~/.n8n-node-cli/.n8n`. To develop against an n8n you run yourself, use `n8n-node dev --external-n8n`; `--custom-user-folder` only applies in that mode.
 
 ## Version history
 
