@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to this project are documented here. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). From the next release onward, `npm run release` generates this section automatically from conventional commit messages.
+All notable changes to this project are documented here. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Entries are written by hand in each release PR; publishing happens when a `vX.Y.Z` tag is pushed.
 
 ## [Unreleased]
 
